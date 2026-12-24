@@ -32,7 +32,7 @@ Os itens e as definições ficam em `%APPDATA%\GirAncora`. Se houver uma pasta `
 
 ## Internet
 
-Só com o seu consentimento, o GirAncora pergunta ao GitHub uma vez por dia se há uma nova versão. Não instala nada sozinho nem envia dados de utilização. Também só com o seu consentimento, descarrega uma vez por dia as taxas de câmbio do Banco Central Europeu.
+Só com o seu consentimento, o GirAncora pergunta ao GitHub uma vez por dia se há uma nova versão. Não instala nada sozinho nem envia dados de utilização. Também só com o seu consentimento, descarrega uma vez por dia as taxas de câmbio do Banco Central Europeu. Para o tempo, só se o ativar, a sua localização arredondada a cerca de 1 km é enviada ao MET Norway. Os calendários são pedidos apenas aos endereços que introduzir.
 
 ## Para empresas
 

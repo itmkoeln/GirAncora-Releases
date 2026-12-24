@@ -32,7 +32,7 @@ Get-FileHash .\GirAncora-Setup-*.exe
 
 ## İnternet
 
-GirAncora yalnızca izninizle günde bir kez GitHub'a yeni sürüm olup olmadığını sorar. Kendiliğinden bir şey kurmaz ve kullanım verisi göndermez. Yine yalnızca izninizle, Avrupa Merkez Bankası döviz kurlarını günde bir kez indirir.
+GirAncora yalnızca izninizle günde bir kez GitHub'a yeni sürüm olup olmadığını sorar. Kendiliğinden bir şey kurmaz ve kullanım verisi göndermez. Yine yalnızca izninizle, Avrupa Merkez Bankası döviz kurlarını günde bir kez indirir. Hava durumu için, yalnızca açarsanız, yaklaşık 1 km'ye yuvarlanan konumunuz MET Norway'e gönderilir. Takvimler yalnızca girdiğiniz adreslerden istenir.
 
 ## Kuruluşlar için
 

@@ -32,7 +32,7 @@ Einträge und Einstellungen liegen in `%APPDATA%\GirAncora`. Liegt neben der EXE
 
 ## Internet
 
-Nur mit deiner Zustimmung fragt GirAncora einmal täglich bei GitHub nach einer neuen Version. Es installiert nichts von selbst und sendet keine Nutzungsdaten. Ebenfalls nur mit Zustimmung lädt es einmal täglich die Währungskurse der Europäischen Zentralbank.
+Nur mit deiner Zustimmung fragt GirAncora einmal täglich bei GitHub nach einer neuen Version. Es installiert nichts von selbst und sendet keine Nutzungsdaten. Ebenfalls nur mit Zustimmung lädt es einmal täglich die Währungskurse der Europäischen Zentralbank. Für das Wetter geht, nur wenn du es einschaltest, dein auf etwa 1 km gerundeter Ort an MET Norway. Kalender fragt GirAncora nur unter den Adressen ab, die du einträgst.
 
 ## Für Firmen
 
