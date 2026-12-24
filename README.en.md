@@ -6,7 +6,7 @@ Circular app launcher for Windows 10, 11 and Windows Server 2016 to 2025. This i
 
 **Quick access instead of a cluttered Start menu:** your most important programs, folders and links sit in a circle, one key away. No ads, no suggestions, no account.
 
-**[Download the latest version](https://github.com/itmkoeln/GirAncora-Releases/releases/latest)** · [Website](https://itmkoeln.github.io/GirAncora/en/) · [Source code](https://github.com/itmkoeln/GirAncora)
+**[Download the latest version](https://github.com/itmkoeln/GirAncora-Releases/releases/latest)** · [Source code](https://github.com/itmkoeln/GirAncora)
 
 | File | For |
 |---|---|
