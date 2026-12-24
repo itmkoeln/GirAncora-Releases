@@ -32,11 +32,15 @@ Voci e impostazioni si trovano in `%APPDATA%\GirAncora`. Se accanto all'EXE c'è
 
 ## Internet
 
-Solo con il tuo consenso GirAncora chiede a GitHub una volta al giorno se c'è una nuova versione. Non installa nulla da solo e non invia dati di utilizzo.
+Solo con il tuo consenso GirAncora chiede a GitHub una volta al giorno se c'è una nuova versione. Non installa nulla da solo e non invia dati di utilizzo. Sempre solo con il tuo consenso, scarica una volta al giorno i cambi della Banca centrale europea.
+
+## Per le aziende
+
+Gli amministratori possono definire dock, impostazioni e blocchi tramite Criteri di gruppo o un file: [guida per amministratori, in inglese](https://github.com/itmkoeln/GirAncora/blob/master/ADMIN.en.md).
 
 ## Segnalare un problema
 
-Clic destro sul centro del dock, **Segnala un problema…**. Vedi prima il contenuto e lo incolli tu nel [modulo](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml).
+Clic destro sul centro del dock, **Aiuto > Segnala un problema…**. Vedi prima il contenuto e lo incolli tu nel [modulo](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml).
 
 ## Licenza
 

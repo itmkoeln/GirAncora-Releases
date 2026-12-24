@@ -32,11 +32,15 @@ Los elementos y la configuración están en `%APPDATA%\GirAncora`. Si junto al E
 
 ## Internet
 
-Solo con tu permiso, GirAncora pregunta a GitHub una vez al día si hay una versión nueva. No instala nada por su cuenta ni envía datos de uso.
+Solo con tu permiso, GirAncora pregunta a GitHub una vez al día si hay una versión nueva. No instala nada por su cuenta ni envía datos de uso. También solo con tu permiso, descarga una vez al día los tipos de cambio del Banco Central Europeo.
+
+## Para empresas
+
+Los administradores pueden definir docks, configuración y bloqueos mediante directivas de grupo o un archivo: [guía para administradores, en inglés](https://github.com/itmkoeln/GirAncora/blob/master/ADMIN.en.md).
 
 ## Informar de un problema
 
-Clic derecho en el centro del dock, **Informar de un problema…**. Primero ves el informe y lo pegas tú en el [formulario](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml).
+Clic derecho en el centro del dock, **Ayuda > Informar de un problema…**. Primero ves el informe y lo pegas tú en el [formulario](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml).
 
 ## Licencia
 

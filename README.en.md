@@ -32,11 +32,15 @@ Items and settings are stored in `%APPDATA%\GirAncora`. If there is a folder nam
 
 ## Internet
 
-Only with your consent, GirAncora asks GitHub once a day whether there is a new version. It installs nothing by itself and sends no usage data.
+Only with your consent, GirAncora asks GitHub once a day whether there is a new version. It installs nothing by itself and sends no usage data. Also only with your consent, it loads the exchange rates of the European Central Bank once a day.
+
+## For organizations
+
+Administrators can provide docks, settings and restrictions through Group Policy or a file: [guide for administrators](https://github.com/itmkoeln/GirAncora/blob/master/ADMIN.en.md).
 
 ## Reporting a problem
 
-Right-click the center of the dock, **Report a problem…**. You see the report first and paste it into the [form](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml) yourself.
+Right-click the center of the dock, **Help > Report a problem…**. You see the report first and paste it into the [form](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml) yourself.
 
 ## License
 

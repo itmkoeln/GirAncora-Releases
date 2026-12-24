@@ -32,11 +32,15 @@ Einträge und Einstellungen liegen in `%APPDATA%\GirAncora`. Liegt neben der EXE
 
 ## Internet
 
-Nur mit deiner Zustimmung fragt GirAncora einmal täglich bei GitHub nach einer neuen Version. Es installiert nichts von selbst und sendet keine Nutzungsdaten.
+Nur mit deiner Zustimmung fragt GirAncora einmal täglich bei GitHub nach einer neuen Version. Es installiert nichts von selbst und sendet keine Nutzungsdaten. Ebenfalls nur mit Zustimmung lädt es einmal täglich die Währungskurse der Europäischen Zentralbank.
+
+## Für Firmen
+
+Administratoren können Docks, Einstellungen und Sperren per Gruppenrichtlinie oder Datei vorgeben: [Anleitung für Administratoren](https://github.com/itmkoeln/GirAncora/blob/master/ADMIN.md).
 
 ## Fehler melden
 
-Rechtsklick auf die Dockmitte, **Fehler melden…**. Du siehst den Bericht vorher und fügst ihn selbst in das [Formular](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml) ein.
+Rechtsklick auf die Dockmitte, **Hilfe > Fehler melden…**. Du siehst den Bericht vorher und fügst ihn selbst in das [Formular](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml) ein.
 
 ## Lizenz
 

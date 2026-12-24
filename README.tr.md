@@ -32,11 +32,15 @@ Get-FileHash .\GirAncora-Setup-*.exe
 
 ## İnternet
 
-GirAncora yalnızca izninizle günde bir kez GitHub'a yeni sürüm olup olmadığını sorar. Kendiliğinden bir şey kurmaz ve kullanım verisi göndermez.
+GirAncora yalnızca izninizle günde bir kez GitHub'a yeni sürüm olup olmadığını sorar. Kendiliğinden bir şey kurmaz ve kullanım verisi göndermez. Yine yalnızca izninizle, Avrupa Merkez Bankası döviz kurlarını günde bir kez indirir.
+
+## Kuruluşlar için
+
+Yöneticiler dock'ları, ayarları ve kısıtlamaları Grup İlkesi veya bir dosyayla belirleyebilir: [yöneticiler için kılavuz, İngilizce](https://github.com/itmkoeln/GirAncora/blob/master/ADMIN.en.md).
 
 ## Sorun bildirme
 
-Dock'un ortasına sağ tıklayın, **Sorun bildir…**. Raporu önce görür ve [forma](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml) kendiniz yapıştırırsınız.
+Dock'un ortasına sağ tıklayın, **Yardım > Sorun bildir…**. Raporu önce görür ve [forma](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml) kendiniz yapıştırırsınız.
 
 ## Lisans
 

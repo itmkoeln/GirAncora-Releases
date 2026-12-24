@@ -32,11 +32,15 @@ Os itens e as definições ficam em `%APPDATA%\GirAncora`. Se houver uma pasta `
 
 ## Internet
 
-Só com o seu consentimento, o GirAncora pergunta ao GitHub uma vez por dia se há uma nova versão. Não instala nada sozinho nem envia dados de utilização.
+Só com o seu consentimento, o GirAncora pergunta ao GitHub uma vez por dia se há uma nova versão. Não instala nada sozinho nem envia dados de utilização. Também só com o seu consentimento, descarrega uma vez por dia as taxas de câmbio do Banco Central Europeu.
+
+## Para empresas
+
+Os administradores podem definir docks, definições e bloqueios através da Política de Grupo ou de um ficheiro: [guia para administradores, em inglês](https://github.com/itmkoeln/GirAncora/blob/master/ADMIN.en.md).
 
 ## Comunicar um problema
 
-Clique com o botão direito no centro do dock, **Comunicar um problema…**. Vê primeiro o relatório e cola-o no [formulário](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml).
+Clique com o botão direito no centro do dock, **Ajuda > Comunicar um problema…**. Vê primeiro o relatório e cola-o no [formulário](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml).
 
 ## Licença
 
