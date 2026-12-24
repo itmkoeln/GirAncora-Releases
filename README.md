@@ -4,6 +4,8 @@
 
 Kreisförmiger Programmstarter für Windows 10, 11 und Windows Server 2016 bis 2025. Hier liegen die fertigen Programme.
 
+**Schnellzugriff statt überladenem Startmenü:** Deine wichtigsten Programme, Ordner und Links liegen in einem Kreis, eine Taste entfernt. Keine Werbung, keine Vorschläge, kein Konto.
+
 **[Neueste Version herunterladen](https://github.com/itmkoeln/GirAncora-Releases/releases/latest)** · [Quellcode](https://github.com/itmkoeln/GirAncora)
 
 | Datei | Für |
@@ -26,7 +28,15 @@ Die Dateien sind nicht signiert, deshalb kann Windows beim ersten Start warnen. 
 Get-FileHash .\GirAncora-Setup-*.exe
 ```
 
-Einträge und Einstellungen liegen in `%APPDATA%\GirAncora`. Liegt neben der EXE ein Ordner `Data`, bleibt alles dort (portabel).
+Einträge und Einstellungen liegen in `%APPDATA%\GirAncora`. Liegt neben der EXE ein Ordner `Data`, bleibt alles dort (portabel). Unter **Daten und Sicherung** legst du den Datenordner zum Beispiel nach OneDrive, damit mehrere PCs ein Dock teilen, exportierst alles in eine Datei und stellst eine der letzten 5 automatischen Sicherungen wieder her.
+
+## Internet
+
+Nur mit deiner Zustimmung fragt GirAncora einmal täglich bei GitHub nach einer neuen Version. Es installiert nichts von selbst und sendet keine Nutzungsdaten.
+
+## Fehler melden
+
+Rechtsklick auf die Dockmitte, **Fehler melden…**. Du siehst den Bericht vorher und fügst ihn selbst in das [Formular](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml) ein.
 
 ## Lizenz
 

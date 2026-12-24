@@ -4,6 +4,8 @@
 
 Circular app launcher for Windows 10, 11 and Windows Server 2016 to 2025. This is where you find the ready-to-run programs.
 
+**Quick access instead of a cluttered Start menu:** your most important programs, folders and links sit in a circle, one key away. No ads, no suggestions, no account.
+
 **[Download the latest version](https://github.com/itmkoeln/GirAncora-Releases/releases/latest)** · [Source code](https://github.com/itmkoeln/GirAncora)
 
 | File | For |
@@ -26,7 +28,15 @@ The files are not signed, so Windows may show a warning on first start. Compare 
 Get-FileHash .\GirAncora-Setup-*.exe
 ```
 
-Items and settings are stored in `%APPDATA%\GirAncora`. If there is a folder named `Data` next to the EXE, everything stays there (portable).
+Items and settings are stored in `%APPDATA%\GirAncora`. If there is a folder named `Data` next to the EXE, everything stays there (portable). Under **Data and backup** you can move the data folder, for example to OneDrive so that several PCs share one dock, export everything to a file and restore one of the last 5 automatic backups.
+
+## Internet
+
+Only with your consent, GirAncora asks GitHub once a day whether there is a new version. It installs nothing by itself and sends no usage data.
+
+## Reporting a problem
+
+Right-click the center of the dock, **Report a problem…**. You see the report first and paste it into the [form](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml) yourself.
 
 ## License
 

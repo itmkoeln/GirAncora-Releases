@@ -4,6 +4,8 @@
 
 Windows 10, 11 ve Windows Server 2016–2025 için dairesel program başlatıcı. Kullanıma hazır programlar burada.
 
+**Kalabalık Başlat menüsü yerine hızlı erişim:** en önemli programlarınız, klasörleriniz ve bağlantılarınız bir dairede, tek tuş uzağınızda. Reklam yok, öneri yok, hesap yok.
+
 **[Son sürümü indir](https://github.com/itmkoeln/GirAncora-Releases/releases/latest)** · [Kaynak kod](https://github.com/itmkoeln/GirAncora)
 
 | Dosya | Kullanım |
@@ -26,7 +28,15 @@ Dosyalar imzalı değildir, bu yüzden Windows ilk başlatmada uyarı gösterebi
 Get-FileHash .\GirAncora-Setup-*.exe
 ```
 
-Öğeler ve ayarlar `%APPDATA%\GirAncora` klasöründedir. EXE'nin yanında `Data` adlı bir klasör varsa her şey orada tutulur (taşınabilir).
+Öğeler ve ayarlar `%APPDATA%\GirAncora` klasöründedir. EXE'nin yanında `Data` adlı bir klasör varsa her şey orada tutulur (taşınabilir). **Veriler ve yedekleme** altında veri klasörünü örneğin OneDrive'a taşıyarak dock'u birden çok bilgisayarda paylaşabilir, her şeyi bir dosyaya aktarabilir ve son 5 otomatik yedekten birini geri yükleyebilirsiniz.
+
+## İnternet
+
+GirAncora yalnızca izninizle günde bir kez GitHub'a yeni sürüm olup olmadığını sorar. Kendiliğinden bir şey kurmaz ve kullanım verisi göndermez.
+
+## Sorun bildirme
+
+Dock'un ortasına sağ tıklayın, **Sorun bildir…**. Raporu önce görür ve [forma](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml) kendiniz yapıştırırsınız.
 
 ## Lisans
 

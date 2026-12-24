@@ -4,6 +4,8 @@
 
 Lançador circular de programas para Windows 10, 11 e Windows Server 2016 a 2025. Aqui encontra os programas prontos a usar.
 
+**Acesso rápido em vez de um menu Iniciar sobrecarregado:** os seus programas, pastas e ligações mais importantes estão num círculo, à distância de uma tecla. Sem publicidade, sem sugestões, sem conta.
+
 **[Transferir a versão mais recente](https://github.com/itmkoeln/GirAncora-Releases/releases/latest)** · [Código-fonte](https://github.com/itmkoeln/GirAncora)
 
 | Ficheiro | Para |
@@ -26,7 +28,15 @@ Os ficheiros não estão assinados, por isso o Windows pode mostrar um aviso no 
 Get-FileHash .\GirAncora-Setup-*.exe
 ```
 
-Os itens e as definições ficam em `%APPDATA%\GirAncora`. Se houver uma pasta `Data` junto do EXE, fica tudo aí (portátil).
+Os itens e as definições ficam em `%APPDATA%\GirAncora`. Se houver uma pasta `Data` junto do EXE, fica tudo aí (portátil). Em **Dados e cópia de segurança** pode mover a pasta de dados, por exemplo para o OneDrive para partilhar o dock entre vários PCs, exportar tudo para um ficheiro e restaurar uma das 5 últimas cópias automáticas.
+
+## Internet
+
+Só com o seu consentimento, o GirAncora pergunta ao GitHub uma vez por dia se há uma nova versão. Não instala nada sozinho nem envia dados de utilização.
+
+## Comunicar um problema
+
+Clique com o botão direito no centro do dock, **Comunicar um problema…**. Vê primeiro o relatório e cola-o no [formulário](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml).
 
 ## Licença
 

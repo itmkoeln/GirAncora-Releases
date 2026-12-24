@@ -4,6 +4,8 @@
 
 Avvio rapido circolare dei programmi per Windows 10, 11 e Windows Server dal 2016 al 2025. Qui trovi i programmi pronti all'uso.
 
+**Accesso rapido invece di un menu Start sovraccarico:** i programmi, le cartelle e i link più importanti stanno in un cerchio, a un tasto di distanza. Niente pubblicità, niente suggerimenti, nessun account.
+
 **[Scarica l'ultima versione](https://github.com/itmkoeln/GirAncora-Releases/releases/latest)** · [Codice sorgente](https://github.com/itmkoeln/GirAncora)
 
 | File | Per |
@@ -26,7 +28,15 @@ I file non sono firmati, quindi Windows può mostrare un avviso al primo avvio. 
 Get-FileHash .\GirAncora-Setup-*.exe
 ```
 
-Voci e impostazioni si trovano in `%APPDATA%\GirAncora`. Se accanto all'EXE c'è una cartella `Data`, tutto resta lì (versione portatile).
+Voci e impostazioni si trovano in `%APPDATA%\GirAncora`. Se accanto all'EXE c'è una cartella `Data`, tutto resta lì (versione portatile). In **Dati e backup** puoi spostare la cartella dei dati, ad esempio in OneDrive per condividere il dock tra più PC, esportare tutto in un file e ripristinare uno degli ultimi 5 backup automatici.
+
+## Internet
+
+Solo con il tuo consenso GirAncora chiede a GitHub una volta al giorno se c'è una nuova versione. Non installa nulla da solo e non invia dati di utilizzo.
+
+## Segnalare un problema
+
+Clic destro sul centro del dock, **Segnala un problema…**. Vedi prima il contenuto e lo incolli tu nel [modulo](https://github.com/itmkoeln/GirAncora/issues/new?template=fehler.yml).
 
 ## Licenza
 
