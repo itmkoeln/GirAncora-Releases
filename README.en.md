@@ -8,11 +8,11 @@ Circular app launcher for Windows 10, 11 and Windows Server 2016 to 2025. This i
 
 | File | For |
 |---|---|
-| **GirAncora-Setup-x64.exe** | **Installer** for Windows 10 from 1607, Windows 11, Windows Server 2016 to 2025. Includes Start menu entry, autostart and uninstall. |
-| GirAncora-Setup-ARM64.exe | Installer for Windows on ARM devices |
-| GirAncora-x64.exe | Portable, no installation: Windows x64 |
-| GirAncora-ARM64.exe | Portable, no installation: ARM |
-| GirAncora-x64-klein.exe | Portable, no installation: small variant, requires the [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) |
+| **GirAncora-Setup-x.y.z-x64.exe** | **Installer** for Windows 10 from 1607, Windows 11, Windows Server 2016 to 2025. Includes Start menu entry, autostart and uninstall. |
+| GirAncora-Setup-x.y.z-ARM64.exe | Installer for Windows on ARM devices |
+| GirAncora-x.y.z-x64.exe | Portable, no installation: Windows x64 |
+| GirAncora-x.y.z-ARM64.exe | Portable, no installation: ARM |
+| GirAncora-x.y.z-x64-klein.exe | Portable, no installation: small variant, requires the [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) |
 
 ## Getting started
 
@@ -23,7 +23,7 @@ Circular app launcher for Windows 10, 11 and Windows Server 2016 to 2025. This i
 The files are not signed, so Windows may show a warning on first start. Compare with `SHA256SUMS.txt` to make sure the download is unchanged:
 
 ```
-Get-FileHash .\GirAncora-Setup-x64.exe
+Get-FileHash .\GirAncora-Setup-*.exe
 ```
 
 Items and settings are stored in `%APPDATA%\GirAncora`. If there is a folder named `Data` next to the EXE, everything stays there (portable).

@@ -8,11 +8,11 @@ Kreisförmiger Programmstarter für Windows 10, 11 und Windows Server 2016 bis 2
 
 | Datei | Für |
 |---|---|
-| **GirAncora-Setup-x64.exe** | **Installer** für Windows 10 ab 1607, Windows 11, Windows Server 2016 bis 2025. Startmenü, Autostart und Deinstallation inklusive. |
-| GirAncora-Setup-ARM64.exe | Installer für Windows auf ARM-Geräten |
-| GirAncora-x64.exe | Ohne Installation (portabel): Windows x64 |
-| GirAncora-ARM64.exe | Ohne Installation (portabel): ARM |
-| GirAncora-x64-klein.exe | Ohne Installation (portabel): Kleine Variante, braucht die [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) |
+| **GirAncora-Setup-x.y.z-x64.exe** | **Installer** für Windows 10 ab 1607, Windows 11, Windows Server 2016 bis 2025. Startmenü, Autostart und Deinstallation inklusive. |
+| GirAncora-Setup-x.y.z-ARM64.exe | Installer für Windows auf ARM-Geräten |
+| GirAncora-x.y.z-x64.exe | Ohne Installation (portabel): Windows x64 |
+| GirAncora-x.y.z-ARM64.exe | Ohne Installation (portabel): ARM |
+| GirAncora-x.y.z-x64-klein.exe | Ohne Installation (portabel): Kleine Variante, braucht die [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) |
 
 ## Starten
 
@@ -23,7 +23,7 @@ Kreisförmiger Programmstarter für Windows 10, 11 und Windows Server 2016 bis 2
 Die Dateien sind nicht signiert, deshalb kann Windows beim ersten Start warnen. Ob der Download unverändert ist, zeigt der Vergleich mit `SHA256SUMS.txt`:
 
 ```
-Get-FileHash .\GirAncora-Setup-x64.exe
+Get-FileHash .\GirAncora-Setup-*.exe
 ```
 
 Einträge und Einstellungen liegen in `%APPDATA%\GirAncora`. Liegt neben der EXE ein Ordner `Data`, bleibt alles dort (portabel).

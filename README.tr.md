@@ -8,11 +8,11 @@ Windows 10, 11 ve Windows Server 2016–2025 için dairesel program başlatıcı
 
 | Dosya | Kullanım |
 |---|---|
-| **GirAncora-Setup-x64.exe** | Windows 10 (1607 ve sonrası), Windows 11, Windows Server 2016–2025 için **kurulum programı**. Başlat menüsü, otomatik başlatma ve kaldırma dahildir. |
-| GirAncora-Setup-ARM64.exe | ARM cihazlarda Windows için kurulum programı |
-| GirAncora-x64.exe | Taşınabilir, kurulum gerekmez: Windows x64 |
-| GirAncora-ARM64.exe | Taşınabilir, kurulum gerekmez: ARM |
-| GirAncora-x64-klein.exe | Taşınabilir, kurulum gerekmez: küçük sürüm, [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) gerektirir |
+| **GirAncora-Setup-x.y.z-x64.exe** | Windows 10 (1607 ve sonrası), Windows 11, Windows Server 2016–2025 için **kurulum programı**. Başlat menüsü, otomatik başlatma ve kaldırma dahildir. |
+| GirAncora-Setup-x.y.z-ARM64.exe | ARM cihazlarda Windows için kurulum programı |
+| GirAncora-x.y.z-x64.exe | Taşınabilir, kurulum gerekmez: Windows x64 |
+| GirAncora-x.y.z-ARM64.exe | Taşınabilir, kurulum gerekmez: ARM |
+| GirAncora-x.y.z-x64-klein.exe | Taşınabilir, kurulum gerekmez: küçük sürüm, [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) gerektirir |
 
 ## Başlarken
 
@@ -23,7 +23,7 @@ Windows 10, 11 ve Windows Server 2016–2025 için dairesel program başlatıcı
 Dosyalar imzalı değildir, bu yüzden Windows ilk başlatmada uyarı gösterebilir. İndirmenin değişmediğini `SHA256SUMS.txt` ile karşılaştırarak doğrulayın:
 
 ```
-Get-FileHash .\GirAncora-Setup-x64.exe
+Get-FileHash .\GirAncora-Setup-*.exe
 ```
 
 Öğeler ve ayarlar `%APPDATA%\GirAncora` klasöründedir. EXE'nin yanında `Data` adlı bir klasör varsa her şey orada tutulur (taşınabilir).

@@ -8,11 +8,11 @@ Lançador circular de programas para Windows 10, 11 e Windows Server 2016 a 2025
 
 | Ficheiro | Para |
 |---|---|
-| **GirAncora-Setup-x64.exe** | **Instalador** para Windows 10 a partir de 1607, Windows 11, Windows Server 2016 a 2025. Com menu Iniciar, arranque automático e desinstalação. |
-| GirAncora-Setup-ARM64.exe | Instalador para Windows em dispositivos ARM |
-| GirAncora-x64.exe | Portátil, sem instalação: Windows x64 |
-| GirAncora-ARM64.exe | Portátil, sem instalação: ARM |
-| GirAncora-x64-klein.exe | Portátil, sem instalação: variante pequena, requer o [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) |
+| **GirAncora-Setup-x.y.z-x64.exe** | **Instalador** para Windows 10 a partir de 1607, Windows 11, Windows Server 2016 a 2025. Com menu Iniciar, arranque automático e desinstalação. |
+| GirAncora-Setup-x.y.z-ARM64.exe | Instalador para Windows em dispositivos ARM |
+| GirAncora-x.y.z-x64.exe | Portátil, sem instalação: Windows x64 |
+| GirAncora-x.y.z-ARM64.exe | Portátil, sem instalação: ARM |
+| GirAncora-x.y.z-x64-klein.exe | Portátil, sem instalação: variante pequena, requer o [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) |
 
 ## Começar
 
@@ -23,7 +23,7 @@ Lançador circular de programas para Windows 10, 11 e Windows Server 2016 a 2025
 Os ficheiros não estão assinados, por isso o Windows pode mostrar um aviso no primeiro arranque. Compare com `SHA256SUMS.txt` para confirmar que a transferência está intacta:
 
 ```
-Get-FileHash .\GirAncora-Setup-x64.exe
+Get-FileHash .\GirAncora-Setup-*.exe
 ```
 
 Os itens e as definições ficam em `%APPDATA%\GirAncora`. Se houver uma pasta `Data` junto do EXE, fica tudo aí (portátil).

@@ -8,11 +8,11 @@ Avvio rapido circolare dei programmi per Windows 10, 11 e Windows Server dal 201
 
 | File | Per |
 |---|---|
-| **GirAncora-Setup-x64.exe** | **Programma di installazione** per Windows 10 dalla 1607, Windows 11, Windows Server dal 2016 al 2025. Con menu Start, avvio automatico e disinstallazione. |
-| GirAncora-Setup-ARM64.exe | Programma di installazione per Windows su dispositivi ARM |
-| GirAncora-x64.exe | Portatile, senza installazione: Windows x64 |
-| GirAncora-ARM64.exe | Portatile, senza installazione: ARM |
-| GirAncora-x64-klein.exe | Portatile, senza installazione: variante piccola, richiede [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) |
+| **GirAncora-Setup-x.y.z-x64.exe** | **Programma di installazione** per Windows 10 dalla 1607, Windows 11, Windows Server dal 2016 al 2025. Con menu Start, avvio automatico e disinstallazione. |
+| GirAncora-Setup-x.y.z-ARM64.exe | Programma di installazione per Windows su dispositivi ARM |
+| GirAncora-x.y.z-x64.exe | Portatile, senza installazione: Windows x64 |
+| GirAncora-x.y.z-ARM64.exe | Portatile, senza installazione: ARM |
+| GirAncora-x.y.z-x64-klein.exe | Portatile, senza installazione: variante piccola, richiede [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) |
 
 ## Per iniziare
 
@@ -23,7 +23,7 @@ Avvio rapido circolare dei programmi per Windows 10, 11 e Windows Server dal 201
 I file non sono firmati, quindi Windows può mostrare un avviso al primo avvio. Confronta con `SHA256SUMS.txt` per verificare che il download sia integro:
 
 ```
-Get-FileHash .\GirAncora-Setup-x64.exe
+Get-FileHash .\GirAncora-Setup-*.exe
 ```
 
 Voci e impostazioni si trovano in `%APPDATA%\GirAncora`. Se accanto all'EXE c'è una cartella `Data`, tutto resta lì (versione portatile).
